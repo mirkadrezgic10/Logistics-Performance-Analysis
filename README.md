@@ -417,5 +417,5 @@ The analysis revealed several important insights into shipment performance, cust
 
 The complete interactive Power BI dashboard is available in the repository:
 
-[Download Power BI Dashboard](powerbi/Logistics_Performance_Dashboard.pbix)
+[Download Power BI Dashboard](powerbi/Logistic_Performance_Dashboard.pbix)
 
