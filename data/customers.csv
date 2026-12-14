@@ -1,0 +1,81 @@
+﻿CustomerID,CustomerName,CustomerType,Industry,City,Region
+C001,Delta Plus 01,Manufacturing,Proizvodnja hrane,Beograd,Beogradski
+C002,Prima Market 02,E-commerce,Odeća i obuća,Novi Sad,Vojvodina
+C003,Balkan Plus 03,Retail,Maloprodaja,Beograd,Beogradski
+C004,Prima Plus 04,Retail,Apoteke,Beograd,Beogradski
+C005,Most Plus 05,Manufacturing,Proizvodnja nameštaja,Leskovac,Južna Srbija
+C006,Orion Shop 06,Manufacturing,Proizvodnja nameštaja,Beograd,Beogradski
+C007,Panonija Market 07,E-commerce,Online trgovina,Niš,Južna Srbija
+C008,Jadran Centar 08,Retail,Supermarket,Čačak,Zapadna Srbija
+C009,Eko Distribucija 09,Wholesale,Veleprodaja,Novi Pazar,Jugozapadna Srbija
+C010,Privatni klijent 010,Individual,Fizičko lice,Zrenjanin,Vojvodina
+C011,Sigma Group 11,Manufacturing,Industrijska oprema,Sombor,Vojvodina
+C012,Morava Plus 12,E-commerce,Elektronika,Novi Sad,Vojvodina
+C013,Privatni klijent 013,Individual,Fizičko lice,Niš,Južna Srbija
+C014,Jadran Logistik 14,Retail,Supermarket,Pančevo,Beogradski
+C015,Delta Market 15,Retail,Apoteke,Sombor,Vojvodina
+C016,Atlas Logistik 16,Manufacturing,Proizvodnja nameštaja,Leskovac,Južna Srbija
+C017,Prima Plus 17,Retail,Apoteke,Sombor,Vojvodina
+C018,Atlas Trade 18,Retail,Supermarket,Beograd,Beogradski
+C019,Vektor Centar 19,Retail,Apoteke,Novi Sad,Vojvodina
+C020,Klik Shop 20,Retail,Apoteke,Sombor,Vojvodina
+C021,Nova Plus 21,Retail,Apoteke,Kragujevac,Šumadija
+C022,Lumen Shop 22,Manufacturing,Industrijska oprema,Kragujevac,Šumadija
+C023,Nova Distribucija 23,Retail,Supermarket,Niš,Južna Srbija
+C024,Sfera Logistik 24,E-commerce,Odeća i obuća,Beograd,Beogradski
+C025,Most Centar 25,E-commerce,Online trgovina,Sombor,Vojvodina
+C026,Eko Distribucija 26,Retail,Supermarket,Užice,Zapadna Srbija
+C027,Privatni klijent 027,Individual,Fizičko lice,Beograd,Beogradski
+C028,Delta Group 28,Manufacturing,Proizvodnja hrane,Leskovac,Južna Srbija
+C029,Eko Trade 29,Retail,Apoteke,Subotica,Vojvodina
+C030,Privatni klijent 030,Individual,Fizičko lice,Kragujevac,Šumadija
+C031,Mreža Distribucija 31,Retail,Apoteke,Novi Sad,Vojvodina
+C032,Orion Distribucija 32,E-commerce,Odeća i obuća,Čačak,Zapadna Srbija
+C033,Privatni klijent 033,Individual,Fizičko lice,Užice,Zapadna Srbija
+C034,Jadran Commerce 34,Retail,Maloprodaja,Novi Sad,Vojvodina
+C035,Balkan Market 35,E-commerce,Odeća i obuća,Užice,Zapadna Srbija
+C036,Prima Logistik 36,Retail,Maloprodaja,Novi Sad,Vojvodina
+C037,Orion Commerce 37,Manufacturing,Industrijska oprema,Leskovac,Južna Srbija
+C038,Privatni klijent 038,Individual,Fizičko lice,Zrenjanin,Vojvodina
+C039,Privatni klijent 039,Individual,Fizičko lice,Novi Pazar,Jugozapadna Srbija
+C040,Jadran Industrija 40,Wholesale,Distribucija robe,Zrenjanin,Vojvodina
+C041,Balkan Group 41,E-commerce,Online trgovina,Niš,Južna Srbija
+C042,Lumen Plus 42,Manufacturing,Proizvodnja hrane,Niš,Južna Srbija
+C043,Morava Plus 43,E-commerce,Online trgovina,Sombor,Vojvodina
+C044,Privatni klijent 044,Individual,Fizičko lice,Čačak,Zapadna Srbija
+C045,Klik Plus 45,Retail,Apoteke,Kragujevac,Šumadija
+C046,Lumen Industrija 46,E-commerce,Online trgovina,Užice,Zapadna Srbija
+C047,Vektor Market 47,Wholesale,Veleprodaja,Zrenjanin,Vojvodina
+C048,Most Shop 48,Manufacturing,Proizvodnja nameštaja,Čačak,Zapadna Srbija
+C049,Privatni klijent 049,Individual,Fizičko lice,Beograd,Beogradski
+C050,Panonija Market 50,E-commerce,Online trgovina,Novi Pazar,Jugozapadna Srbija
+C051,Eko Logistik 51,E-commerce,Elektronika,Leskovac,Južna Srbija
+C052,Atlas Market 52,E-commerce,Elektronika,Pančevo,Beogradski
+C053,Sfera Trade 53,Wholesale,Veleprodaja,Leskovac,Južna Srbija
+C054,Privatni klijent 054,Individual,Fizičko lice,Niš,Južna Srbija
+C055,Vektor Shop 55,Retail,Maloprodaja,Pančevo,Beogradski
+C056,Tara Commerce 56,E-commerce,Elektronika,Beograd,Beogradski
+C057,Prima Industrija 57,Retail,Maloprodaja,Novi Pazar,Jugozapadna Srbija
+C058,Morava Centar 58,E-commerce,Odeća i obuća,Niš,Južna Srbija
+C059,Panonija Trade 59,Manufacturing,Proizvodnja hrane,Novi Pazar,Jugozapadna Srbija
+C060,Urban Logistik 60,Manufacturing,Proizvodnja hrane,Leskovac,Južna Srbija
+C061,Privatni klijent 061,Individual,Fizičko lice,Novi Sad,Vojvodina
+C062,Atlas Shop 62,E-commerce,Online trgovina,Novi Sad,Vojvodina
+C063,Privatni klijent 063,Individual,Fizičko lice,Užice,Zapadna Srbija
+C064,Sigma Market 64,Manufacturing,Proizvodnja nameštaja,Beograd,Beogradski
+C065,Urban Group 65,Manufacturing,Proizvodnja nameštaja,Užice,Zapadna Srbija
+C066,Panonija Plus 66,E-commerce,Elektronika,Novi Pazar,Jugozapadna Srbija
+C067,Mreža Industrija 67,Retail,Supermarket,Sombor,Vojvodina
+C068,Privatni klijent 068,Individual,Fizičko lice,Novi Sad,Vojvodina
+C069,Sfera Market 69,Retail,Apoteke,Užice,Zapadna Srbija
+C070,Nova Group 70,E-commerce,Online trgovina,Kragujevac,Šumadija
+C071,Privatni klijent 071,Individual,Fizičko lice,Čačak,Zapadna Srbija
+C072,Mreža Centar 72,E-commerce,Odeća i obuća,Leskovac,Južna Srbija
+C073,Prima Commerce 73,Manufacturing,Industrijska oprema,Sombor,Vojvodina
+C074,Delta Market 74,E-commerce,Online trgovina,Subotica,Vojvodina
+C075,Delta Commerce 75,Wholesale,Veleprodaja,Subotica,Vojvodina
+C076,Delta Distribucija 76,Wholesale,Distribucija robe,Niš,Južna Srbija
+C077,Balkan Shop 77,E-commerce,Elektronika,Beograd,Beogradski
+C078,Nova Commerce 78,E-commerce,Online trgovina,Čačak,Zapadna Srbija
+C079,Most Distribucija 79,Wholesale,Veleprodaja,Leskovac,Južna Srbija
+C080,Nova Distribucija 80,E-commerce,Online trgovina,Novi Pazar,Jugozapadna Srbija

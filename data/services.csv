@@ -1,0 +1,5 @@
+﻿ServiceID,ServiceName,ServiceLevel,SLA_Days,BasePriceRSD
+S01,Standardna,Standard,3,350
+S02,Ekspresna,Express,1,650
+S03,Paketomat,Pickup point,4,280
+S04,Paletna,Freight,5,1200
