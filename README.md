@@ -399,7 +399,165 @@ The interactive Power BI dashboard provides a visual overview of logistics opera
 
 ### 5.1 Executive Overview
 
-The Executive Overview page provides a high-level summary of business performance through key performance indicators and visualizations.
+The interactive Power BI dashboard provides an overview of logistics performance, combining financial results, delivery efficiency, SLA compliance, and hub-level performance.
+
+## Power BI Dashboard
+
+The interactive Power BI dashboard provides an overview of logistics performance, combining financial results, delivery efficiency, SLA compliance, and hub-level performance.
+
+### 1. Executive Overview
+
+#### Shipment Volume & Financial Performance
+
+| Metric | Definition | Business Purpose |
+|---|---|---|
+| Total Shipments | Total number of unique shipments. | Measures overall shipment volume. |
+| Total Revenue | Sum of revenue generated from all shipments. | Shows total business revenue. |
+| Total Transport Cost | Sum of transportation costs. | Measures logistics operating costs. |
+| Total Profit | Total Revenue minus Total Transport Cost. | Shows the profit generated from shipments. |
+| Profit Margin % | Total Profit divided by Total Revenue, multiplied by 100. | Measures profitability relative to revenue. |
+
+#### Delivery Performance
+
+| Metric | Definition | Business Purpose |
+|---|---|---|
+| On-Time Shipments | Number of delivered shipments completed within the SLA. | Measures successful on-time deliveries. |
+| On-Time Delivery % | On-Time Shipments divided by Delivered Shipments, multiplied by 100. | Shows the percentage of delivered shipments completed on time. |
+| Average Delivery Time | Average number of days between pickup and delivery. | Measures delivery speed. |
+| Delivered Shipments | Number of shipments with delivered status. | Shows how many shipments have been completed. |
+
+#### SLA Performance
+
+| Metric | Definition | Business Purpose |
+|---|---|---|
+| SLA Late Shipments | Number of delivered shipments exceeding the service-level agreement (SLA). | Identifies shipments that failed to meet agreed delivery times. |
+| SLA Rate % | SLA Late Shipments divided by Delivered Shipments, multiplied by 100. | Measures the share of delivered shipments that exceeded SLA. |
+| Shipments Exceeding SLA Rate % | Delivered shipments exceeding SLA divided by Total Shipments, multiplied by 100. | Shows the SLA delay share across the entire shipment volume. |
+
+### 2. Hub Details
+
+This page provides a comparison of logistics hub performance, focusing on delivery delays and SLA compliance.
+
+| Metric | Definition | Business Purpose |
+|---|---|---|
+| Delayed Shipments | Number of shipments with Delayed delivery status. | Identifies shipments marked as delayed. |
+| Delayed Rate % | Delayed Shipments divided by Total Shipments, multiplied by 100. | Shows the percentage of shipments marked as delayed. |
+
+The dashboard enables users to compare hub performance, identify locations with higher delay rates, and evaluate delivery efficiency across the logistics network.
+#### 2.1 Executive Overview – Dashboard Visualizations
+
+#### 2.1.1 Monthly On-Time vs Delayed Shipments
+
+**Chart Type:** Line Chart
+
+This chart displays the monthly number of shipments by delivery status: Delivered, Delayed, Failed, and In Transit.
+
+**Business Purpose:**
+- Tracks monthly shipment volume by delivery status.
+- Shows changes in delivery performance over time.
+- Helps identify months with increases or decreases in delayed and failed shipments.
+
+#### 2.1.2 Shipments by Hub and Status
+
+**Chart Type:** Stacked Column Chart
+
+This chart compares the number of shipments across logistics hubs, broken down by delivery status: Delivered, Delayed, Failed, and In Transit.
+
+**Business Purpose:**
+- Compares shipment volumes across different hubs.
+- Shows the distribution of delivery statuses at each hub.
+- Helps identify hubs with higher numbers of delayed or failed shipments.
+
+#### 2.1.3  Delayed Rate by Hub %
+
+**Chart Type:** Clustered Bar Chart
+
+This chart compares three delivery performance indicators across logistics hubs: Delayed Rate %, SLA Rate %, and Shipments Exceeding SLA Rate %.
+
+**Business Purpose:**
+- Compares delay and SLA performance across hubs.
+- Identifies hubs with higher delay rates.
+- Highlights differences between shipments marked as delayed and shipments exceeding their agreed SLA delivery time.
+
+#### 2.1.4 Dashboard Filters
+
+The Executive Overview page includes three interactive slicers:
+
+- **Year:** Filters dashboard data by year.
+- **Month:** Filters dashboard data by month.
+- **Hub Name:** Filters dashboard data by logistics hub.
+
+These filters allow users to explore logistics performance across different time periods and hubs.
+
+#### 2.2 Hub Details – Dashboard Visualizations
+
+The Hub Details page provides an interactive analysis of logistics performance at the individual hub level. All visualizations respond to the selected hub, allowing users to compare operational, financial, and delivery performance over time.
+
+#### 2.2.1 Monthly Delayed Shipments
+
+**Chart Type:** Monthly Trend Chart
+
+Displays the number of delayed shipments for each month at the selected hub.
+
+**Business Purpose:**
+- Tracks monthly changes in delayed shipments.
+- Identifies periods with increased delivery delays.
+- Helps monitor delivery performance over time.
+
+#### 2.2.2 Average Delivery Time by Month
+
+**Chart Type:** Monthly Trend Chart
+
+Shows the average delivery time in days for each month at the selected hub.
+
+**Business Purpose:**
+- Monitors delivery speed over time.
+- Identifies months with longer average delivery times.
+- Helps evaluate consistency in delivery performance.
+
+#### 2.2.3 Total Revenue and Total Transport Cost by Month
+
+**Chart Type:** Monthly Comparison Chart
+
+Compares monthly revenue and transportation costs generated by shipments handled by the selected hub.
+
+**Business Purpose:**
+- Tracks monthly financial performance.
+- Compares revenue against transportation costs.
+- Helps identify changes in the financial contribution of each hub.
+
+#### 2.2.4  Shipment Details
+
+**Chart Type:** Detailed Data Table
+
+Provides shipment-level information for the selected hub, allowing users to inspect individual shipments and their relevant attributes.
+
+**Business Purpose:**
+- Supports detailed examination of shipment records.
+- Helps identify specific shipments requiring attention.
+- Provides a detailed view behind the aggregated dashboard metrics.
+
+#### 2.2.5  Shipments by Delivery Status
+
+**Chart Type:** Delivery Status Distribution Chart
+
+Displays the distribution of shipments across delivery statuses at the selected hub.
+
+**Business Purpose:**
+- Shows the composition of shipment statuses.
+- Highlights the proportion of delivered, delayed, failed, and in-transit shipments.
+- Helps assess the overall delivery status distribution.
+
+#### 2.2.6  Top 5 Delayed Shipments
+
+**Chart Type:** Top 5 Ranking Chart
+
+Highlights the five delayed shipments with the highest delay values at the selected hub.
+
+**Business Purpose:**
+- Identifies shipments with the most significant delays.
+- Helps prioritize shipments requiring investigation.
+- Supports operational decision-making and delay management.
 
 ![Executive Overview](images/executive_overview.png)
 
