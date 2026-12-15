@@ -434,19 +434,9 @@ The interactive Power BI dashboard provides an overview of logistics performance
 | SLA Rate % | SLA Late Shipments divided by Delivered Shipments, multiplied by 100. | Measures the share of delivered shipments that exceeded SLA. |
 | Shipments Exceeding SLA Rate % | Delivered shipments exceeding SLA divided by Total Shipments, multiplied by 100. | Shows the SLA delay share across the entire shipment volume. |
 
-### 2. Hub Details
+#### 1.1 Executive Overview – Dashboard Visualizations
 
-This page provides a comparison of logistics hub performance, focusing on delivery delays and SLA compliance.
-
-| Metric | Definition | Business Purpose |
-|---|---|---|
-| Delayed Shipments | Number of shipments with Delayed delivery status. | Identifies shipments marked as delayed. |
-| Delayed Rate % | Delayed Shipments divided by Total Shipments, multiplied by 100. | Shows the percentage of shipments marked as delayed. |
-
-The dashboard enables users to compare hub performance, identify locations with higher delay rates, and evaluate delivery efficiency across the logistics network.
-#### 2.1 Executive Overview – Dashboard Visualizations
-
-#### 2.1.1 Monthly On-Time vs Delayed Shipments
+#### 1.1.1 Monthly On-Time vs Delayed Shipments
 
 **Chart Type:** Line Chart
 
@@ -457,7 +447,7 @@ This chart displays the monthly number of shipments by delivery status: Delivere
 - Shows changes in delivery performance over time.
 - Helps identify months with increases or decreases in delayed and failed shipments.
 
-#### 2.1.2 Shipments by Hub and Status
+#### 1.1.2 Shipments by Hub and Status
 
 **Chart Type:** Stacked Column Chart
 
@@ -468,7 +458,7 @@ This chart compares the number of shipments across logistics hubs, broken down b
 - Shows the distribution of delivery statuses at each hub.
 - Helps identify hubs with higher numbers of delayed or failed shipments.
 
-#### 2.1.3  Delayed Rate by Hub %
+#### 1.1.3  Delayed Rate by Hub %
 
 **Chart Type:** Clustered Bar Chart
 
@@ -479,7 +469,7 @@ This chart compares three delivery performance indicators across logistics hubs:
 - Identifies hubs with higher delay rates.
 - Highlights differences between shipments marked as delayed and shipments exceeding their agreed SLA delivery time.
 
-#### 2.1.4 Dashboard Filters
+#### 1.1.4 Dashboard Filters
 
 The Executive Overview page includes three interactive slicers:
 
@@ -488,6 +478,18 @@ The Executive Overview page includes three interactive slicers:
 - **Hub Name:** Filters dashboard data by logistics hub.
 
 These filters allow users to explore logistics performance across different time periods and hubs.
+![Executive Overview](images/executive_overview.png)
+
+### 2. Hub Details
+
+This page provides a comparison of logistics hub performance, focusing on delivery delays and SLA compliance.
+
+| Metric | Definition | Business Purpose |
+|---|---|---|
+| Delayed Shipments | Number of shipments with Delayed delivery status. | Identifies shipments marked as delayed. |
+| Delayed Rate % | Delayed Shipments divided by Total Shipments, multiplied by 100. | Shows the percentage of shipments marked as delayed. |
+
+The dashboard enables users to compare hub performance, identify locations with higher delay rates, and evaluate delivery efficiency across the logistics network.
 
 #### 2.2 Hub Details – Dashboard Visualizations
 
@@ -558,10 +560,6 @@ Highlights the five delayed shipments with the highest delay values at the selec
 - Identifies shipments with the most significant delays.
 - Helps prioritize shipments requiring investigation.
 - Supports operational decision-making and delay management.
-
-![Executive Overview](images/executive_overview.png)
-
-### 5.2 Hub Details
 
 The Hub Details page enables a more detailed analysis of individual distribution hubs and their operational performance.
 
